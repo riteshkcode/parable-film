@@ -1,0 +1,204 @@
+{
+  "title": "The Kite",
+  "note": "Demo film for the kit: four beats, no narration. Beat lengths come from the 2.0 words/second story pace; add a narration wav per beat and each beat takes the voice's real length instead.",
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 16,
+  "caption_size": 50,
+  "palette_name": "dusk_warm",
+  "beats": [
+    {
+      "id": "b1",
+      "scene": "kite:b1",
+      "palette": "dusk_warm",
+      "line": "A boy flew his kite on the hill above the village.",
+      "camera": [
+        [
+          0,
+          540,
+          1000.0,
+          1.0
+        ],
+        [
+          5.8,
+          610,
+          1045.0,
+          1.12
+        ]
+      ],
+      "place": "hill_dusk",
+      "sfx": [
+        {
+          "t": 0.0,
+          "name": "wind",
+          "gain": 0.5,
+          "dur": 6.0
+        },
+        {
+          "t": 0.6,
+          "name": "birds",
+          "gain": 0.35,
+          "dur": 3.0
+        }
+      ],
+      "action_at": {
+        "0": "the boy leans back, the kite pulls, its tail swings",
+        "2": "the kite bobs higher, a bird crosses behind it",
+        "4": "wind strokes cross the hill, his arm adjusts the string"
+      }
+    },
+    {
+      "id": "b2",
+      "scene": "kite:b2",
+      "palette": "dusk_warm",
+      "line": "One evening the string snapped and the kite went over the trees.",
+      "camera": [
+        [
+          0,
+          540,
+          1020.0,
+          1.05
+        ],
+        [
+          6.3,
+          700,
+          1070.0,
+          1.2
+        ]
+      ],
+      "place": "hill_dusk",
+      "sfx": [
+        {
+          "t": 0.0,
+          "name": "wind",
+          "gain": 0.45,
+          "dur": 6.4
+        },
+        {
+          "t": 1.0,
+          "name": "snap",
+          "gain": 0.8
+        },
+        {
+          "t": 1.3,
+          "name": "flap",
+          "gain": 0.4,
+          "dur": 1.2
+        },
+        {
+          "t": 2.4,
+          "name": "birds",
+          "gain": 0.25,
+          "dur": 2.0
+        }
+      ],
+      "action_at": {
+        "0": "the string is taut, his arm is up",
+        "2": "the string snaps and whips back, his hands fly apart",
+        "4": "the kite tumbles right, over the tree line",
+        "6": "the kite drops behind the trees, he turns to follow it"
+      }
+    },
+    {
+      "id": "b3",
+      "scene": "kite:b3",
+      "palette": "dusk_warm",
+      "line": "He came back with no kite, and stood in the wind.",
+      "camera": [
+        [
+          0,
+          540,
+          1023.8,
+          1.06
+        ],
+        [
+          5.8,
+          520,
+          1057.9,
+          1.16
+        ]
+      ],
+      "place": "hill_dusk",
+      "sfx": [
+        {
+          "t": 0.0,
+          "name": "wind",
+          "gain": 0.6,
+          "dur": 5.8
+        },
+        {
+          "t": 1.0,
+          "name": "birds",
+          "gain": 0.2,
+          "dur": 3.0
+        },
+        {
+          "t": 3.0,
+          "name": "wind",
+          "gain": 0.35,
+          "dur": 3.0
+        }
+      ],
+      "action_at": {
+        "0": "he stands with empty hands, the wind pushes his coat",
+        "2": "wind strokes cross the frame, his head turns to the empty sky",
+        "4": "a bird crosses; he does not lift a hand"
+      }
+    },
+    {
+      "id": "b4",
+      "scene": "kite:b4",
+      "palette": "dawn_pale",
+      "line": "Then he made another out of newspaper, and held the string loose.",
+      "camera": [
+        [
+          0,
+          560,
+          1008.2,
+          1.02
+        ],
+        [
+          6.3,
+          640,
+          1051.6,
+          1.14
+        ]
+      ],
+      "place": "orchard_dawn",
+      "sfx": [
+        {
+          "t": 0.0,
+          "name": "wind",
+          "gain": 0.45,
+          "dur": 6.4
+        },
+        {
+          "t": 0.5,
+          "name": "paper",
+          "gain": 0.3
+        },
+        {
+          "t": 1.6,
+          "name": "birds",
+          "gain": 0.4,
+          "dur": 3.0
+        },
+        {
+          "t": 3.2,
+          "name": "flap",
+          "gain": 0.25,
+          "dur": 1.0
+        }
+      ],
+      "action_at": {
+        "0": "he ties the new kite's string, the paper shivers",
+        "2": "the kite lifts, he lets the string run through his hand",
+        "4": "the kite rises past the bird, the tail streams",
+        "6": "he stands with a loose hand, the kite high and steady"
+      }
+    }
+  ],
+  "grain": 0.02
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Film</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; background:#111014; color:#efe9dc; font:16px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;
+         display:flex; flex-direction:column; align-items:center; gap:18px; padding:24px 16px 40px; }
+  h1 { font-size:18px; font-weight:600; margin:0; letter-spacing:.01em; }
+  .frame { width:min(92vw, 420px); border-radius:14px; overflow:hidden; background:#000; box-shadow:0 10px 40px rgba(0,0,0,.5); }
+  video { display:block; width:100%; height:auto; }
+  .meta { font-size:13px; color:#a9a29a; text-align:center; }
+  a.dl { display:inline-block; padding:11px 18px; border-radius:10px; background:#efe9dc; color:#151318;
+         text-decoration:none; font-weight:600; font-size:14px; }
+</style>
+</head>
+<body>
+  <h1>Title goes here</h1>
+  <!-- plays in the browser on a phone; the download is the original file -->
+  <div class="frame">
+    <video src="film.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
+  </div>
+  <a class="dl" href="film.mp4" download>Download the original</a>
+  <p class="meta">1080x1920 · one narrator · captions</p>
+</body>
+</html>
